@@ -6,7 +6,34 @@ This section describes the general functionality of MITx Online for learners.
 # Accounts
 
 ## Registration
-Learners are able to register a new MITx Online account via the 
+Learners are able to register a new MITx Online account via the "Create Account" button on the home page.
+On the account creation page, leaners are first asked to enter their email address and complete a captcha.  If an account with the email entered already exists, then the user will be redirected to the sign in page and shown a banner indicating an account with that email already exists.
+
+If the email entered doesn't match any existing account then the leaner will be sent a verification email.  The verification email will contain a link to the registration details page where the learner is asked additional information in order to complete their registration.
+The following fields are shown on the registration details page:
+* First name (required)
+    * Name cannot start with a special character ~!@&)(+:'.?,-, and cannot contain any of /^$#*=[]`%_;\\<>{}\"|
+* Last name (required)
+    * Name cannot start with a special character ~!@&)(+:'.?,-, and cannot contain any of /^$#*=[]`%_;\\<>{}\"|
+* Full name (required)
+    * Full name must be between 2 and 254 characters.
+* Public username (required)
+    * Username must be between 3 and 30 characters.
+* Password (required)
+    * Password must be at least 8 character and contain at least one letter and number.
+* Country (required)
+    * State must be defined if the country is United States or Canada.
+* Year of birth (required)
+    * Drop down.
+
+Once the learner completes the registration details page, they are redirected to the "About you" page.  This page asks for the following information:
+* Highest level of education (optional)
+    * Drop-down
+* Are you a (optional)
+    * Collection of checkboxes: Student, Educator, Professional, Other.
+    * If the leaner selects Professional, they are shown additional optional fields.
+
+
 ## Login
 ## Sign out
 ## Password management
