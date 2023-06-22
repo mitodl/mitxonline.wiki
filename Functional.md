@@ -51,8 +51,11 @@ When a leaner enrolls into a course run which is associated with a course, and t
 
 ## Unenrolling
 ### Unenrolling from a course
-### Unenrolling from a program
+A leaner can unenroll from a course run via the dashboard page.  
 
+If a course run is associated with a course that is a requirement or elective of a program then leaner is also able to unenroll from the course run through the program drawer accessed via the dashboard page.  When a learner unenrolls from one or more course runs related by a program, the learner will remain enrolled in the program run.
+### Unenrolling from a program
+A learner can unenroll from a program run via the "My programs" tab on the dashboard page.  When a learner unenrolls from a program, the leaner's course run enrollments are not changed.
 ## Grades
 ## Certificates
 ### Course certificates
