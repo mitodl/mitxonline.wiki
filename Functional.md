@@ -63,7 +63,9 @@ A learner can unenroll from a program run via the "My programs" tab on the dashb
 
 ## Course about page
 **Start dates**
+
 **Enrollment access**
+
 **Price**
 
 ## Dashboard page
