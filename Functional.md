@@ -39,10 +39,14 @@ Programs contain a collection of courses that are expected to be completed toget
 A program run represents the delivery of a program.  A program may have multiple program runs that have been delivered at different times.  Each program run defines a first and last day for which the program run is active and users can enroll into the program.
 
 ## Enrollment
-### Enrolling into a course
+### Enrolling into a course run
+A leaner can enroll into a course run anytime between the course run's enrollment start date and enrollment end date.  If no enrollment end date is defined, the user can enroll anytime after the enrollment start date.
 ### Audit enrollment
+If a learner enrolls into a course run without completing the payment process successfully, they will have a course run enrollment mode of `audit`.  This is the default course run enrollment mode.
 ### Verified enrollment
+If a learner enrolls into a course run and completes the payment process successfully, they will have a course run enrollment mode of `verified`.
 ### Program enrollment
+When a leaner enrolls into a course run which is associated with a course, and that course is defined as a requirement or elective for one or more active programs, the learner will be enrolled into those active programs.
 ### Blocked countries
 
 ## Unenrolling
