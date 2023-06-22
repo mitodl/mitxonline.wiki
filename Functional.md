@@ -87,7 +87,9 @@ If a leaner is enrolled into a course run associated with a required or elective
 
 **Program record**
 The program record is accessed via a link on the program dashboard.
+
 * Sharing program record
+
 * Partner schools
 
 
