@@ -73,7 +73,9 @@ The dashboard page is accessed via the drop-down menu in the top right of the MI
 ### Courses
 All of a leaner's course run enrollments for course runs with an expiration date which is before or on the current date, or not define, are displayed in cards under the "My courses" tab.  
 
-Leaners are able to unenroll from a course run via the menu in the top-right of each course run enrollment.
+Learners are able to unenroll from a course run via the menu in the top-right of the course run enrollment card.
+
+Learners are able to opt out of receiving emails related to a course run by clicking "Email settings" from the menu in the top-right of the course run enrollment card and then unchecking the "Receive course emails" checkbox inside the modal.  Clicking "Save" will persist this change and close the modal.
 
 ### Programs
 All of a learner's program run enrollments are displayed in cards under the "My programs" tab.  The "My programs" tab is only displayed if the learner has a program run enrollment.
@@ -81,7 +83,7 @@ All of a learner's program run enrollments are displayed in cards under the "My 
 Leaners are able to unenroll from a program run via the menu in the top-right of each program run enrollment card.
 
 **Program drawer**
-The program drawer is accessed by clicking on one of the program run enrollments displayed under the "My programs" tab.  The program drawer displays all courses defined as requirements or electives for the related program.
+The program drawer displays all courses defined as requirements or electives for the related program.  The program drawer is accessed by clicking on the title or number of courses link of the program run enrollments cards displayed under the "My programs" tab.
 
 If a leaner is enrolled into a course run associated with a required or elective course in the program, then the course card in the program dashboard should display:
 * The course run start date; if the course run end date is in the future or not defined.
