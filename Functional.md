@@ -19,6 +19,7 @@ The following fields are shown on the registration details page:
     * Full name must be between 2 and 254 characters.
 * Public username (required)
     * Username must be between 3 and 30 characters.
+    * Username must be unique within MITx Online and edX.
 * Password (required)
     * Password must be at least 8 character and contain at least one letter and number.
 * Country (required)
