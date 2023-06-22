@@ -34,7 +34,9 @@ Course runs define dates for:
 
 ## Program structure
 ### Program
+Programs contain a collection of courses that are expected to be completed together in order to earn a program certificate.  Courses are added to programs as either requirements or electives.
 ### Program run
+A program run represents the delivery of a program.  A program may have multiple program runs that have been delivered at different times.  Each program run defines a first and last day for which the program run is active and users can enroll into the program.
 
 ## Enrollment
 ### Enrolling into a course
