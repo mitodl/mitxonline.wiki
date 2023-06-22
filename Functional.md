@@ -26,8 +26,8 @@ A course run represents the delivery of a course.  An MITx Online course might h
 
 Course runs define dates for:
 * The first and last days students can enroll.
-* The first and last days for which the course is active
-* When the course run begins and the user can access course material
+* The first and last days for which the course is active.
+* When the course run begins and the user can access course material.
 * The day certificates should be available to users.
 * The date beyond which the learner can not enroll in the paid course mode.
 * The date beyond which the learner should not see link to this course run on their dashboard.
@@ -67,10 +67,20 @@ A learner can unenroll from a program run via the "My programs" tab on the dashb
 **Price**
 
 ## Dashboard page
+The dashboard page is accessed via the drop-down menu in the top right of the MITx Online application.  For leaners who have no active course or program enrollments, the page will display a link to the MITx Online home page.
 ### Courses
+All of a leaner's course run enrollments for course runs with an expiration date which is before or on the current date, or not define, are displayed under the "My courses" tab.  Leaners are able to unenroll from a course run via the menu in the top-right of each course run enrollment.
 ### Programs
+All of a learner's program run enrollments are displayed under the "My programs" tab.  Leaners are able to unenroll from a program run via the menu in the top-right of each program run enrollment.
 **Program drawer**
+The program drawer is accessed by clicking on one of the program run enrollments displayed under the "My programs" tab.  The program drawer displays all courses defined as requirements or electives for the related program.
+
+If a leaner is enrolled into a course run associated with a required or elective course in the program, then the course card in the program dashboard should display:
+* The course run start date; if the course run end date is in the future or not defined.
+* The course run end date; if the course run end date is in the past.
+* "In progress" badge; if the course run end date is in the future or not defined, and the course run start date is in the past.
 **Program record**
+The program record is accessed via a link on the program dashboard.
 * Sharing program record
 * Partner schools
 
