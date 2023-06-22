@@ -72,9 +72,12 @@ A learner can unenroll from a program run via the "My programs" tab on the dashb
 The dashboard page is accessed via the drop-down menu in the top right of the MITx Online application.  For leaners who have no active course or program enrollments, the page will display a link to the MITx Online home page.
 ### Courses
 All of a leaner's course run enrollments for course runs with an expiration date which is before or on the current date, or not define, are displayed in cards under the "My courses" tab.  
+
 Leaners are able to unenroll from a course run via the menu in the top-right of each course run enrollment.
+
 ### Programs
 All of a learner's program run enrollments are displayed in cards under the "My programs" tab.  The "My programs" tab is only displayed if the learner has a program run enrollment.
+
 Leaners are able to unenroll from a program run via the menu in the top-right of each program run enrollment card.
 
 **Program drawer**
