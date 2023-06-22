@@ -74,6 +74,7 @@ Leaners are able to unenroll from a course run via the menu in the top-right of 
 ### Programs
 All of a learner's program run enrollments are displayed in cards under the "My programs" tab.  The "My programs" tab is only displayed if the learner has a program run enrollment.
 Leaners are able to unenroll from a program run via the menu in the top-right of each program run enrollment card.
+
 **Program drawer**
 The program drawer is accessed by clicking on one of the program run enrollments displayed under the "My programs" tab.  The program drawer displays all courses defined as requirements or electives for the related program.
 
@@ -81,6 +82,7 @@ If a leaner is enrolled into a course run associated with a required or elective
 * The course run start date; if the course run end date is in the future or not defined.
 * The course run end date; if the course run end date is in the past.
 * "In progress" badge; if the course run end date is in the future or not defined, and the course run start date is in the past.
+
 **Program record**
 The program record is accessed via a link on the program dashboard.
 * Sharing program record
