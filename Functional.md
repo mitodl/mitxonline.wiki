@@ -6,6 +6,7 @@ This section describes the general functionality of MITx Online for learners.
 # Accounts
 
 ## Registration
+Learners are able to register a new MITx Online account via the 
 ## Login
 ## Sign out
 ## Password management
@@ -97,4 +98,25 @@ The program record is accessed via a link on the program dashboard.
 
 * Partner schools
 
+# Ecommerce
+## Products
+## Discounts
+## Flexible pricing
+### Request process
+## Purchasing a course run product
+### Checkout process
+**Applying discounts**
+**Discount codes**
+**Flexible pricing**
+## Refund process
+
+# Email notifications
+# Administration
+## Accounts
+## Creating a course guide
+## Creating a program guide
+## Ecommerce
+### Configuring flexing pricing guide
+### Flexible pricing administration guide
+# Hubspot
 
