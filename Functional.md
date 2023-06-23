@@ -12,20 +12,14 @@ On the account creation page, leaners are first asked to enter their email addre
 If the email entered doesn't match any existing account then the leaner will be sent a verification email.  The verification email will contain a link to the registration details page where the learner is asked additional information in order to complete their registration.
 The following fields are shown on the registration details page:
 * First name (required)
-    * Name cannot start with a special character ~!@&)(+:'.?,-, and cannot contain any of /^$#*=[]`%_;\\<>{}\"|
 * Last name (required)
-    * Name cannot start with a special character ~!@&)(+:'.?,-, and cannot contain any of /^$#*=[]`%_;\\<>{}\"|
 * Full name (required)
-    * Full name must be between 2 and 254 characters.
 * Public username (required)
-    * Username must be between 3 and 30 characters.
-    * Username must be unique within MITx Online and edX.
 * Password (required)
-    * Password must be at least 8 character and contain at least one letter and number.
 * Country (required)
-    * State must be defined if the country is United States or Canada.
 * Year of birth (required)
-    * Drop down.
+
+Validations for these fields are detailed in [Profile Validations](#Validations)
 
 Once the learner completes the registration details page, they are redirected to the "About you" page.  This page asks for the following information:
 * Highest level of education (optional)
@@ -46,6 +40,22 @@ The learner login process flow:
 ## Password management
 ## Profile
 ### Validations
+Validations are enforced for the following profile fields:
+* First name (required)
+    * Name cannot start with a special character ~!@&)(+:'.?,-, and cannot contain any of /^$#*=[]`%_;\\<>{}\"|
+* Last name (required)
+    * Name cannot start with a special character ~!@&)(+:'.?,-, and cannot contain any of /^$#*=[]`%_;\\<>{}\"|
+* Full name (required)
+    * Full name must be between 2 and 254 characters.
+* Public username (required)
+    * Username must be between 3 and 30 characters.
+    * Username must be unique within MITx Online and edX.
+* Password (required)
+    * Password must be at least 8 character and contain at least one letter and number.
+* Country (required)
+    * State must be defined if the country is United States or Canada.
+* Year of birth (required)
+    * Drop down.
 ### Requested information
 ### Updating
 ## Account management
