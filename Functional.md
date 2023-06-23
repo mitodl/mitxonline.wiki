@@ -201,6 +201,36 @@ The following learner information is synced with HubSpot contacts:
 * Is a educator
 * Is a other
 
-## Deals
-### Lines
+## Products
 
+## Deals
+A HubSpot deal represents a purchase or free enrollment into a course run.  The course run must be associated with a product within MITx Online.
+
+Deals are created in HubSpot whenever a learner enrolls into a course run or attempts payment for a product.
+
+The following details from MITx Online are sent to HubSpot when a learner enrolls or attempts payment, or their enrollment or payment are updated:
+* Order Status
+* Percent Discount
+* Discount savings
+* Discount Type
+* Coupon Code
+* Amount
+* Close date
+    * This value is equal to most recent update timestamp for the corresponding fulfilled order in MITx Online.
+
+**Leaner upgrades enrollment**
+If the learner first enrolls into a course run for free and later pays for certified enrollment, the existing HubSpot deal associated with the course run enrollment will be updated.  After successful payment in MITx Online, a the HubSpot deal will have a populated close date, a deal stage of processed.
+
+Unlike the example above, existing deals are not updated if they correspond to a different course or product.  For example, if a learner enrolls into courseA for free, then a HubSpot deal will be create.  If the learner later pays for courseB, then a new HubSpot deal will be created.
+
+### Lines
+Lines in HubSpot represent individual items that are part of a deal.  This is similar to items on a receipt - each item on the receipt would represent a line in HubSpot.  Lines are created at the same time as deals.  A line is updated whenever a learner enrolls or unenrolls from a course run.
+
+The following details from MITx Online are included in HubSpot lines:
+* Order Status
+* Enrollment Mode
+* Change Status
+* HubSpot product ID
+* Product version
+* Product ID
+* Product price
