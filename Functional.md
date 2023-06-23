@@ -19,7 +19,7 @@ The following fields are shown on the registration details page:
 * Country (required)
 * Year of birth (required)
 
-Validations for these fields are detailed in [Profile Validations](#Validations)
+Validations for these fields are detailed in [Profile Validations](#Profile validations)
 
 Once the learner completes the registration details page, they are redirected to the "About you" page.  This page asks for the following information:
 * Highest level of education (optional)
@@ -39,7 +39,8 @@ The learner login process flow:
 ## Sign out
 ## Password management
 ## Profile
-### Validations
+A learner's profile contains all of their demographic information.  Email and and password are not considered part of a learners profile.
+### Profile validations
 Validations are enforced for the following profile fields:
 * First name (required)
     * Name cannot start with a special character ~!@&)(+:'.?,-, and cannot contain any of /^$#*=[]`%_;\\<>{}\"|
@@ -50,17 +51,34 @@ Validations are enforced for the following profile fields:
 * Public username (required)
     * Username must be between 3 and 30 characters.
     * Username must be unique within MITx Online and edX.
-* Password (required)
-    * Password must be at least 8 character and contain at least one letter and number.
 * Country (required)
     * State must be defined if the country is United States or Canada.
 * Year of birth (required)
     * Drop down.
 ### Requested information
 ### Updating
+Learners are able to update all of their profile information, except username, from the profile page.  The profile page is accessible via the drop-down menu in the top-right of the application.
 ## Account management
+A learner's account refers to the leaner's email and password.
+### Account validations
+* Password (required)
+    * Password must be at least 8 character and contain at least one letter and number.
 ### Changing email
+A leaner is able to change their account email address on the "Account" page which is accessed via the drop-down menu in the top-right of the application.
+
+To change their email, a learner must:
+* Enter a new email address that is:
+    * Not associated with any learner.
+    * A valid email address.
+* Enter their password.
+* Click the verification link in the verification email which is sent after successfully submitting the change email form.
 ### Changing password
+A leaner is able to change their account password on the "Account" page which is accessed via the drop-down menu in the top-right of the application.
+
+To change their password, a leaner must:
+* Enter their existing password.
+* Enter in a new password which conforms to the password validation.
+* Enter the new password a second time.
 
 # Courses and Programs
 ## Course structure
