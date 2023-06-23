@@ -1,4 +1,4 @@
-This page contains documentation which explains the functionality of MITx Online for learner and administrative users.  The documentation is divided into sections generally based on workflows and use cases that leaners and administrative users perform within MITx Online.
+This page contains documentation which explains the functionality of MITx Online for learner and administrative users.  The documentation is divided into sections generally based on workflows and use cases that learners and administrative users perform within MITx Online.
 
 # General
 This section describes the general functionality of MITx Online for learners.
@@ -7,9 +7,9 @@ This section describes the general functionality of MITx Online for learners.
 
 ## Registration
 Learners are able to register a new MITx Online account via the "Create Account" button on the home page.
-On the account creation page, leaners are first asked to enter their email address and complete a captcha.  If an account with the email entered already exists, then the user will be redirected to the sign in page and shown a banner indicating an account with that email already exists.
+On the account creation page, learners are first asked to enter their email address and complete a captcha.  If an account with the email entered already exists, then the user will be redirected to the sign in page and shown a banner indicating an account with that email already exists.
 
-If the email entered doesn't match any existing account then the leaner will be sent a verification email.  The verification email will contain a link to the registration details page where the learner is asked additional information in order to complete their registration.
+If the email entered doesn't match any existing account then the learner will be sent a verification email.  The verification email will contain a link to the registration details page where the learner is asked additional information in order to complete their registration.
 The following fields are shown on the registration details page:
 * First name (required)
 * Last name (required)
@@ -26,7 +26,7 @@ Once the learner completes the registration details page, they are redirected to
     * Drop-down
 * Are you a (optional)
     * Collection of checkboxes: Student, Educator, Professional, Other.
-    * If the leaner selects Professional, they are shown additional optional fields.
+    * If the learner selects Professional, they are shown additional optional fields.
 
 
 ## Login
@@ -35,9 +35,9 @@ The learner login process flow:
 * If the email doesn't match any existing learner record, an error message is shown: "Couldn't find your account"
 * If the email matches an existing learner record, the learner is redirected to the password screen.
 * If the learner enters in an incorrect password, an error message is shown: "Unable to login with that email and password combination"
-* If the leaner enters in the correct password, they are redirected to the MITx Online homepage.
+* If the learner enters in the correct password, they are redirected to the MITx Online homepage.
 ## Sign out
-## Password management
+When a learner signs out of MITx Online, any session with edX for the learner should also be ended.
 ## Profile
 A learner's profile contains all of their demographic information.  Email and and password are not considered part of a learners profile.
 ### Profile validations
@@ -59,12 +59,12 @@ Validations are enforced for the following profile fields:
 ### Updating
 Learners are able to update all of their profile information, except username, from the profile page.  The profile page is accessible via the drop-down menu in the top-right of the application.
 ## Account management
-A learner's account refers to the leaner's email and password.
+A learner's account refers to the learner's email and password.
 ### Account validations
 * Password (required)
     * Password must be at least 8 character and contain at least one letter and number.
 ### Changing email
-A leaner is able to change their account email address on the "Account" page which is accessed via the drop-down menu in the top-right of the application.
+A learner is able to change their account email address on the "Account" page which is accessed via the drop-down menu in the top-right of the application.
 
 To change their email, a learner must:
 * Enter a new email address that is:
@@ -73,9 +73,9 @@ To change their email, a learner must:
 * Enter their password.
 * Click the verification link in the verification email which is sent after successfully submitting the change email form.
 ### Changing password
-A leaner is able to change their account password on the "Account" page which is accessed via the drop-down menu in the top-right of the application.
+A learner is able to change their account password on the "Account" page which is accessed via the drop-down menu in the top-right of the application.
 
-To change their password, a leaner must:
+To change their password, a learner must:
 * Enter their existing password.
 * Enter in a new password which conforms to the password validation.
 * Enter the new password a second time.
@@ -103,22 +103,22 @@ A program run represents the delivery of a program.  A program may have multiple
 
 ## Enrollment
 ### Enrolling into a course run
-A leaner can enroll into a course run anytime between the course run's enrollment start date and enrollment end date.  If no enrollment end date is defined, the user can enroll anytime after the enrollment start date.
+A learner can enroll into a course run anytime between the course run's enrollment start date and enrollment end date.  If no enrollment end date is defined, the user can enroll anytime after the enrollment start date.
 ### Audit enrollment
 If a learner enrolls into a course run without completing the payment process successfully, they will have a course run enrollment mode of `audit`.  This is the default course run enrollment mode.
 ### Verified enrollment
 If a learner enrolls into a course run and completes the payment process successfully, they will have a course run enrollment mode of `verified`.
 ### Program enrollment
-When a leaner enrolls into a course run which is associated with a course, and that course is defined as a requirement or elective for one or more active programs, the learner will be enrolled into those active programs.
+When a learner enrolls into a course run which is associated with a course, and that course is defined as a requirement or elective for one or more active programs, the learner will be enrolled into those active programs.
 ### Blocked countries
 
 ## Unenrolling
 ### Unenrolling from a course
-A leaner can unenroll from a course run via the dashboard page.  
+A learner can unenroll from a course run via the dashboard page.  
 
-If a course run is associated with a course that is a requirement or elective of a program then leaner is also able to unenroll from the course run through the program drawer accessed via the dashboard page.  When a learner unenrolls from one or more course runs related by a program, the learner will remain enrolled in the program run.
+If a course run is associated with a course that is a requirement or elective of a program then learner is also able to unenroll from the course run through the program drawer accessed via the dashboard page.  When a learner unenrolls from one or more course runs related by a program, the learner will remain enrolled in the program run.
 ### Unenrolling from a program
-A learner can unenroll from a program run via the "My programs" tab on the dashboard page.  When a learner unenrolls from a program, the leaner's course run enrollments are not changed.
+A learner can unenroll from a program run via the "My programs" tab on the dashboard page.  When a learner unenrolls from a program, the learner's course run enrollments are not changed.
 ## Grades
 ## Certificates
 ### Course certificates
@@ -132,9 +132,9 @@ A learner can unenroll from a program run via the "My programs" tab on the dashb
 **Price**
 
 ## Dashboard page
-The dashboard page is accessed via the drop-down menu in the top right of the MITx Online application.  For leaners who have no active course or program enrollments, the page will display a link to the MITx Online home page.
+The dashboard page is accessed via the drop-down menu in the top right of the MITx Online application.  For learners who have no active course or program enrollments, the page will display a link to the MITx Online home page.
 ### Courses
-All of a leaner's course run enrollments for course runs with an expiration date which is before or on the current date, or not define, are displayed in cards under the "My courses" tab.  
+All of a learner's course run enrollments for course runs with an expiration date which is before or on the current date, or not define, are displayed in cards under the "My courses" tab.  
 
 Learners are able to unenroll from a course run via the menu in the top-right of the course run enrollment card.
 
@@ -143,12 +143,12 @@ Learners are able to opt out of receiving emails related to a course run by clic
 ### Programs
 All of a learner's program run enrollments are displayed in cards under the "My programs" tab.  The "My programs" tab is only displayed if the learner has a program run enrollment.
 
-Leaners are able to unenroll from a program run via the menu in the top-right of each program run enrollment card.
+Learners are able to unenroll from a program run via the menu in the top-right of each program run enrollment card.
 
 **Program drawer**
 The program drawer displays all courses defined as requirements or electives for the related program.  The program drawer is accessed by clicking on the title or number of courses link of the program run enrollments cards displayed under the "My programs" tab.
 
-If a leaner is enrolled into a course run associated with a required or elective course in the program, then the course card in the program dashboard should display:
+If a learner is enrolled into a course run associated with a required or elective course in the program, then the course card in the program dashboard should display:
 * The course run start date; if the course run end date is in the future or not defined.
 * The course run end date; if the course run end date is in the past.
 * "In progress" badge; if the course run end date is in the future or not defined, and the course run start date is in the past.
@@ -218,7 +218,7 @@ The following details from MITx Online are sent to HubSpot when a learner enroll
 * Close date
     * This value is equal to most recent update timestamp for the corresponding fulfilled order in MITx Online.
 
-**Leaner upgrades enrollment**
+**Learner upgrades enrollment**
 If the learner first enrolls into a course run for free and later pays for certified enrollment, the existing HubSpot deal associated with the course run enrollment will be updated.  After successful payment in MITx Online, a the HubSpot deal will have a populated close date, a deal stage of processed.
 
 Unlike the example above, existing deals are not updated if they correspond to a different course or product.  For example, if a learner enrolls into courseA for free, then a HubSpot deal will be create.  If the learner later pays for courseB, then a new HubSpot deal will be created.
