@@ -36,6 +36,12 @@ Once the learner completes the registration details page, they are redirected to
 
 
 ## Login
+The learner login process flow:
+* Learner enters email and clicks "Continue"
+* If the email doesn't match any existing learner record, an error message is shown: "Couldn't find your account"
+* If the email matches an existing learner record, the learner is redirected to the password screen.
+* If the learner enters in an incorrect password, an error message is shown: "Unable to login with that email and password combination"
+* If the leaner enters in the correct password, they are redirected to the MITx Online homepage.
 ## Sign out
 ## Password management
 ## Profile
