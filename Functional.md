@@ -111,7 +111,7 @@ If a learner enrolls into a course run and completes the payment process success
 ### Program enrollment
 When a learner enrolls into a course run which is associated with a course, and that course is defined as a requirement or elective for one or more active programs, the learner will be enrolled into those active programs.
 ### Blocked countries
-
+Countries can be associated with course runs in order to restrict learners in those countries from enrolling.
 ## Unenrolling
 ### Unenrolling from a course
 A learner can unenroll from a course run via the dashboard page.  
@@ -173,6 +173,8 @@ The program record is accessed via a link on the program dashboard.
 # Email notifications
 # Administration
 ## Accounts
+### Change username guide
+### Retire user guide
 ## Creating a course guide
 This guide will walk you through the steps required to create a course which leaners can enroll in.
 ## Creating a program guide
