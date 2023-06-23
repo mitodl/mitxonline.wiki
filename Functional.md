@@ -161,8 +161,6 @@ The program record is accessed via a link on the program dashboard.
 * Partner schools
 
 # Ecommerce
-## Products
-## Discounts
 ## Flexible pricing
 ### Request process
 ## Purchasing a course run product
@@ -178,6 +176,8 @@ The program record is accessed via a link on the program dashboard.
 ## Creating a course guide
 ## Creating a program guide
 ## Ecommerce
+### Creating products guide
+### Creating discounts guide
 ### Configuring flexing pricing guide
 ### Flexible pricing administration guide
 # Hubspot
