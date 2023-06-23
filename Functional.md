@@ -181,4 +181,26 @@ The program record is accessed via a link on the program dashboard.
 ### Configuring flexing pricing guide
 ### Flexible pricing administration guide
 # Hubspot
+HubSpot is used by our internal marketing team to analyze and facilitate marketing for MITx Online.  To accomplish this, information from MITx Online is uploaded to HubSpot via HubSpot API calls.
+## Contacts
+Contacts are a HubSpot representation of MITx Online learners.  When a new learner account is created in MITx Online, a new HubSpot contact is created and associated with the learner account in MITx Online.
+
+When a learner updates their profile or account in MITx Online, the corresponding HubSpot contact record is also updated.
+
+The following learner information is synced with HubSpot contacts:
+* Full name
+* Year of birth
+* Gender
+* Company size
+* Job Function
+* Years of experience
+* Leadership level
+* Highest level of education completed
+* Is a student
+* Is a professional
+* Is a educator
+* Is a other
+
+## Deals
+### Lines
 
