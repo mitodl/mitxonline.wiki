@@ -1,7 +1,7 @@
 This page contains documentation which explains the functionality of MITx Online for learner and administrative users.  The documentation is divided into sections generally based on workflows and use cases that learners and administrative users perform within MITx Online.
 
 # General
-This section describes the general functionality of MITx Online for learners.
+This section describes the general functionality of MITx Online for learners and administrators.
 
 # Accounts
 
