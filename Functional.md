@@ -174,6 +174,10 @@ The program record is accessed via a link on the program dashboard.
 # Administration
 ## Accounts
 ### Change username guide
+To update a learner's username:
+* Update the username for the user record in the MITx Online Django admin
+* Update the username for the user record in the edX Django admin
+* Update the MITx Online username (UID) for the user social auths in the Micromasters admin, if applicable.
 ### Retire user guide
 ## Creating a course guide
 This guide will walk you through the steps required to create a course which leaners can enroll in.
