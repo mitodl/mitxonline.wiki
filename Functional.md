@@ -174,12 +174,18 @@ The program record is accessed via a link on the program dashboard.
 # Administration
 ## Accounts
 ## Creating a course guide
+This guide will walk you through the steps required to create a course which leaners can enroll in.
 ## Creating a program guide
+This guide will walk you through the steps required to create a program which leaners can enroll in.
 ## Ecommerce
 ### Creating products guide
+This guide will walk you through the steps required to create a product learners can purchase when paying for enrollment.
 ### Creating discounts guide
+This guide will walk you through the steps required to create a discount learners can use for your product.
 ### Configuring flexing pricing guide
+This guide will walk you through the steps required to create a flexible pricing structure that learners can apply for before paying for enrollment.
 ### Flexible pricing administration guide
+This guide will walk you through the process of managing flexible pricing requests from learners.
 # Hubspot
 HubSpot is used by our internal marketing team to analyze and facilitate marketing for MITx Online.  To accomplish this, information from MITx Online is uploaded to HubSpot via HubSpot API calls.
 ## Contacts
